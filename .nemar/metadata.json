@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing\"",
+  "description": "A BIDS-formatted derivative EEG dataset from 20 participants who completed a classic laboratory task with central fixation on faces, objects, and cars, and a naturalistic free-viewing task with 171 shopping-centre scenes. EEG was recorded with a 128-channel system and synchronized with 500 Hz EyeLink eye tracking. The data are preprocessed (downsampled to 512 Hz, high-pass filtered at 0.1 Hz, bad channels marked) and support investigation of EEG signatures of face processing under natural viewing conditions.",
+  "methods_description": "Raw 1024 Hz EEG (ANT WaveGuard 128-channel and TMSi Refa8, reference Cz) was synchronized with 500 Hz EyeLink 1000 eye tracking using EYE-EEG v0.8. Data were downsampled to 512 Hz, high-pass filtered at 0.1 Hz, channel-rejected, annotated with Xensor digitized electrode locations, and converted to BIDS BrainVision format with MNE-BIDS.",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Anna L. Gert": {
       "orcid": "0000-0002-7725-1479",
@@ -45,6 +50,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "free viewing"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "naturalistic stimuli"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.ve847p",
@@ -67,14 +94,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing\"",
-  "license": "CC-BY-NC-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "29.14 GB (122 files)"
   ],
@@ -87,29 +111,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS derivative EEG dataset from 20 participants performing a naturalistic free-viewing task (wildlab) and a classic lab-based task (classiclab), combined with eye tracking. It contains preprocessed continuous recordings of about 34.7 hours, converted to BrainVision format from the original GIN deposit. The data support investigation of EEG signatures of face processing during natural viewing behavior.",
-  "methods_description": "EEG was recorded at 1024 Hz with a 128-channel ANT WaveGuard cap and TMSi Refa8 amplifier (reference Cz) and synchronized with 500 Hz EyeLink 1000 eye tracking using EYE-EEG. The data were downsampled to 512 Hz, high-pass filtered at 0.1 Hz, and bad channels and segments were marked. Xensor digitized electrode locations were attached, and the recordings were converted to BIDS BrainVision float32 with MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "free viewing"
-    },
-    {
-      "term": "face processing"
-    },
-    {
-      "term": "naturalistic paradigm"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "ad3381faf907410d7dc57037f4b366f5c980dea716be4b6086e30b835024d432"
+  "source_hash": "01264dc631046d612fabd3c6b06707e175f25ccedcdbe520d930e2f1994c232c"
 }
