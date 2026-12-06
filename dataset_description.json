@@ -31,5 +31,6 @@
     "https://doi.gin.g-node.org/10.12751/g-node.ve847p",
     "https://doi.org/10.1111/ejn.15824"
   ],
-  "HowToAcknowledge": "Please cite the original WildLab GIN deposit and European Journal of Neuroscience publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original WildLab GIN deposit and European Journal of Neuroscience publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001232"
 }
