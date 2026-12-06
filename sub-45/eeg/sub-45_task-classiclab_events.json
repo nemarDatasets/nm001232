@@ -1,17 +1,18 @@
 {
   "onset": {
-    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Description": "Event onset time relative to the start of the recording",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Description": "Event duration",
     "Units": "s"
   },
   "sample": {
-    "Description": "The event onset time in number of sampling points.First sample is 0."
+    "Description": "Sample index of event onset at 512 Hz",
+    "Units": "samples"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+    "Description": "Original numeric trigger code when trial_type is an integer marker; 'n/a' for EyeLink EYE-EEG and EEGLAB string labels"
   },
   "trial_type": {
     "Description": "Event trigger or merged EyeLink fixation/saccade/blink label from 3_ITW_*_channelrejTriggersXensor.set",
@@ -19,15 +20,15 @@
       "1": "ClassicLab stimulus onset trigger code 1 (per unfold_lab.m)",
       "180": "Stimulus offset trigger (code 180 per unfold_lab.m / unfold_freeviewing.m)",
       "2": "ClassicLab stimulus onset trigger code 2 (per unfold_lab.m)",
-      "20": "WildLab scene stimulus onset trigger code 20 (per unfold_freeviewing.m)",
+      "20": "not documented upstream",
       "200": "Experiment start trigger (code 200 per unfold_lab.m / unfold_freeviewing.m)",
       "255": "Experiment stop trigger (code 255 per unfold_lab.m / unfold_freeviewing.m)",
       "3": "ClassicLab stimulus onset trigger code 3 (per unfold_lab.m)",
       "4": "ClassicLab stimulus onset trigger code 4 (per unfold_lab.m)",
       "5": "ClassicLab stimulus onset trigger code 5 (per unfold_lab.m)",
-      "R_blink": "not documented upstream",
-      "R_fixation": "not documented upstream",
-      "R_saccade": "not documented upstream",
+      "R_blink": "EyeLink right-eye blink event merged via EYE-EEG",
+      "R_fixation": "EyeLink right-eye fixation onset merged via EYE-EEG",
+      "R_saccade": "EyeLink right-eye saccade onset merged via EYE-EEG",
       "__": "Boundary / recording start marker in EEGLAB event stream"
     }
   }

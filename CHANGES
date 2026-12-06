@@ -1,2 +1,8 @@
+1.0.1 2026-12-06
+  - Aligned Name, README, and sourcedata/README exactly with DataCite title for 10.12751/g-node.ve847p (Version 1.0).
+  - Stripped added DOI/participant suffix from EthicsApprovals so dataset_description.json matches doi:10.1111/ejn.15824 verbatim.
+  - Replaced MNE running IDs in events.tsv value column with original integer trigger codes ('n/a' for string labels) and documented classiclab/wildlab labels from unfold_lab.m and unfold_freeviewing.m.
+  - Recorded upstream 0.1 Hz high-pass filter and 512 Hz resampling in *_eeg.json SoftwareFilters and removed private-status wording from README.
+
 1.0.0 2026-12-06
   - Clean BIDS BrainVision derivative release (CC-BY-NC-SA-4.0) converted from all 40 preprocessed 3_ITW_*_channelrejTriggersXensor.set recordings across 20 subjects (classiclab + wildlab) with local paths and dates scrubbed.

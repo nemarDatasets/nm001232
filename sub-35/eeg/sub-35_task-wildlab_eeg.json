@@ -3,7 +3,17 @@
   "Manufacturer": "ANT Neuro / TMSi",
   "PowerLineFrequency": 50.0,
   "SamplingFrequency": 512.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "High-pass filter": {
+      "CutoffFrequency": 0.1,
+      "Units": "Hz",
+      "FilterType": "causal"
+    },
+    "Resampling": {
+      "TargetSamplingFrequency": 512.0,
+      "Units": "Hz"
+    }
+  },
   "RecordingDuration": 2526.880859375,
   "RecordingType": "continuous",
   "EEGReference": "Cz",

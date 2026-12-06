@@ -1,22 +1,23 @@
 {
   "onset": {
-    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Description": "Event onset time relative to the start of the recording",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Description": "Event duration",
     "Units": "s"
   },
   "sample": {
-    "Description": "The event onset time in number of sampling points.First sample is 0."
+    "Description": "Sample index of event onset at 512 Hz",
+    "Units": "samples"
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+    "Description": "Original numeric trigger code when trial_type is an integer marker; 'n/a' for EyeLink EYE-EEG and EEGLAB string labels"
   },
   "trial_type": {
     "Description": "Event trigger or merged EyeLink fixation/saccade/blink label from 3_ITW_*_channelrejTriggersXensor.set",
     "Levels": {
-      "1": "ClassicLab stimulus onset trigger code 1 (per unfold_lab.m)",
+      "1": "WildLab scene stimulus onset trigger code 1 (per unfold_freeviewing.m)",
       "10": "WildLab scene stimulus onset trigger code 10 (per unfold_freeviewing.m)",
       "100": "WildLab scene stimulus onset trigger code 100 (per unfold_freeviewing.m)",
       "101": "WildLab scene stimulus onset trigger code 101 (per unfold_freeviewing.m)",
@@ -100,7 +101,7 @@
       "18": "WildLab scene stimulus onset trigger code 18 (per unfold_freeviewing.m)",
       "180": "Stimulus offset trigger (code 180 per unfold_lab.m / unfold_freeviewing.m)",
       "19": "WildLab scene stimulus onset trigger code 19 (per unfold_freeviewing.m)",
-      "2": "ClassicLab stimulus onset trigger code 2 (per unfold_lab.m)",
+      "2": "WildLab scene stimulus onset trigger code 2 (per unfold_freeviewing.m)",
       "20": "WildLab scene stimulus onset trigger code 20 (per unfold_freeviewing.m)",
       "200": "Experiment start trigger (code 200 per unfold_lab.m / unfold_freeviewing.m)",
       "21": "WildLab scene stimulus onset trigger code 21 (per unfold_freeviewing.m)",
@@ -116,7 +117,7 @@
       "27": "WildLab scene stimulus onset trigger code 27 (per unfold_freeviewing.m)",
       "28": "WildLab scene stimulus onset trigger code 28 (per unfold_freeviewing.m)",
       "29": "WildLab scene stimulus onset trigger code 29 (per unfold_freeviewing.m)",
-      "3": "ClassicLab stimulus onset trigger code 3 (per unfold_lab.m)",
+      "3": "WildLab scene stimulus onset trigger code 3 (per unfold_freeviewing.m)",
       "30": "WildLab scene stimulus onset trigger code 30 (per unfold_freeviewing.m)",
       "31": "WildLab scene stimulus onset trigger code 31 (per unfold_freeviewing.m)",
       "32": "WildLab scene stimulus onset trigger code 32 (per unfold_freeviewing.m)",
@@ -127,7 +128,7 @@
       "37": "WildLab scene stimulus onset trigger code 37 (per unfold_freeviewing.m)",
       "38": "WildLab scene stimulus onset trigger code 38 (per unfold_freeviewing.m)",
       "39": "WildLab scene stimulus onset trigger code 39 (per unfold_freeviewing.m)",
-      "4": "ClassicLab stimulus onset trigger code 4 (per unfold_lab.m)",
+      "4": "WildLab scene stimulus onset trigger code 4 (per unfold_freeviewing.m)",
       "40": "WildLab scene stimulus onset trigger code 40 (per unfold_freeviewing.m)",
       "41": "WildLab scene stimulus onset trigger code 41 (per unfold_freeviewing.m)",
       "42": "WildLab scene stimulus onset trigger code 42 (per unfold_freeviewing.m)",
@@ -138,7 +139,7 @@
       "47": "WildLab scene stimulus onset trigger code 47 (per unfold_freeviewing.m)",
       "48": "WildLab scene stimulus onset trigger code 48 (per unfold_freeviewing.m)",
       "49": "WildLab scene stimulus onset trigger code 49 (per unfold_freeviewing.m)",
-      "5": "ClassicLab stimulus onset trigger code 5 (per unfold_lab.m)",
+      "5": "WildLab scene stimulus onset trigger code 5 (per unfold_freeviewing.m)",
       "50": "WildLab scene stimulus onset trigger code 50 (per unfold_freeviewing.m)",
       "51": "WildLab scene stimulus onset trigger code 51 (per unfold_freeviewing.m)",
       "52": "WildLab scene stimulus onset trigger code 52 (per unfold_freeviewing.m)",
@@ -219,9 +220,9 @@
       "OStoNH": "WildLab fixation transition from outside stimulus screen (OS) to non-human face (mannequin/advertisement) (NH) (per unfold_freeviewing.m)",
       "OStoNone": "WildLab fixation transition from outside stimulus screen (OS) to background (non-ROI) (None) (per unfold_freeviewing.m)",
       "OStoOS": "WildLab fixation transition from outside stimulus screen (OS) to outside stimulus screen (OS) (per unfold_freeviewing.m)",
-      "R_blink": "not documented upstream",
-      "R_fixation": "not documented upstream",
-      "R_saccade": "not documented upstream",
+      "R_blink": "EyeLink right-eye blink event merged via EYE-EEG",
+      "R_fixation": "EyeLink right-eye fixation onset merged via EYE-EEG",
+      "R_saccade": "EyeLink right-eye saccade onset merged via EYE-EEG",
       "__": "Boundary / recording start marker in EEGLAB event stream",
       "notintrial": "Eye event occurring outside an active stimulus presentation trial"
     }

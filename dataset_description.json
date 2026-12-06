@@ -1,5 +1,5 @@
 {
-  "Name": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing.\"",
+  "Name": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing\"",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative",
   "Authors": [
@@ -18,13 +18,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.12751/g-node.ve847p",
-      "URL": "https://doi.gin.g-node.org/10.12751/g-node.ve847p"
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.ve847p",
+      "Version": "1.0"
     }
   ],
   "License": "CC-BY-NC-SA-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "All 20 participants (15 females and 5 males; age: 19 to 31) reported normal or corrected to normal visual acuity. Participants gave written consent and were unaware of the purpose of the study. They received an hourly reward of either €8.84 or course credits. The study was approved by the local ethics committee (Osnabrück University, 55/10). (doi:10.1111/ejn.15824, Participants)"
+    "The study was approved by the local ethics committee (Osnabrück University, 55/10)."
   ],
   "ReferencesAndLinks": [
     "https://doi.gin.g-node.org/10.12751/g-node.ve847p",
