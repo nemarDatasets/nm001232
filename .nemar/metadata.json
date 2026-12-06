@@ -1,0 +1,115 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Anna L. Gert": {
+      "orcid": "0000-0002-7725-1479",
+      "affiliations": [
+        {
+          "name": "Institute of Cognitive Science, Osnabrück University, Osnabrück, Germany"
+        }
+      ]
+    },
+    "Benedikt V. Ehinger": {
+      "orcid": "0000-0002-6276-3332",
+      "affiliations": [
+        {
+          "name": "Donders Institute for Brain, Cognition and Behaviour Radboud University  Nijmegen The Netherlands"
+        },
+        {
+          "name": "Stuttgart Center for Simulation Science University of Stuttgart  Stuttgart Germany"
+        }
+      ]
+    },
+    "Silja Timm": {},
+    "Tim C. Kietzmann": {
+      "orcid": "0000-0001-8076-6062",
+      "affiliations": [
+        {
+          "name": "Donders Institute for Brain, Cognition and Behaviour Radboud University  Nijmegen The Netherlands"
+        },
+        {
+          "name": "MRC Cognition and Brain Sciences Unit Cambridge University  Cambridge UK"
+        }
+      ]
+    },
+    "Peter König": {
+      "orcid": "0000-0003-3654-5267",
+      "affiliations": [
+        {
+          "name": "Institute of Cognitive Science Osnabrück University  Osnabrück Germany"
+        },
+        {
+          "name": "Department of Neurophysiology and Pathophysiology University Medical Center Hamburg‐Eppendorf  Hamburg Germany"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.12751/g-node.ve847p",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.15824",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001232",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001232",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing.\"",
+  "license": "CC-BY-NC-SA-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "29.14 GB (122 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS derivative EEG dataset from 20 participants performing a naturalistic free-viewing task (wildlab) and a classic lab-based task (classiclab), combined with eye tracking. It contains preprocessed continuous recordings of about 34.7 hours, converted to BrainVision format from the original GIN deposit. The data support investigation of EEG signatures of face processing during natural viewing behavior.",
+  "methods_description": "EEG was recorded at 1024 Hz with a 128-channel ANT WaveGuard cap and TMSi Refa8 amplifier (reference Cz) and synchronized with 500 Hz EyeLink 1000 eye tracking using EYE-EEG. The data were downsampled to 512 Hz, high-pass filtered at 0.1 Hz, and bad channels and segments were marked. Xensor digitized electrode locations were attached, and the recordings were converted to BIDS BrainVision float32 with MNE-BIDS.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "free viewing"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "naturalistic paradigm"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "ad3381faf907410d7dc57037f4b366f5c980dea716be4b6086e30b835024d432"
+}
