@@ -1,0 +1,34 @@
+{
+  "Name": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing.\"",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "Authors": [
+    "Anna L. Gert",
+    "Benedikt V. Ehinger",
+    "Silja Timm",
+    "Tim C. Kietzmann",
+    "Peter König"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "WildLab EYE-EEG + EEGLAB preprocessing pipeline (Gert et al., 2022)",
+      "Description": "Acquired at 1024 Hz (128-ch ANT WaveGuard / TMSi Refa8 + 500 Hz EyeLink 1000), synchronized via EYE-EEG v0.8, downsampled to 512 Hz, high-pass filtered at 0.1 Hz, bad channels/segments marked, Xensor electrode coordinates attached (3_ITW_*_channelrejTriggersXensor.set); converted to clean BrainVision float32 via MNE-BIDS."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.ve847p",
+      "URL": "https://doi.gin.g-node.org/10.12751/g-node.ve847p"
+    }
+  ],
+  "License": "CC-BY-NC-SA-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All 20 participants (15 females and 5 males; age: 19 to 31) reported normal or corrected to normal visual acuity. Participants gave written consent and were unaware of the purpose of the study. They received an hourly reward of either €8.84 or course credits. The study was approved by the local ethics committee (Osnabrück University, 55/10). (doi:10.1111/ejn.15824, Participants)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.gin.g-node.org/10.12751/g-node.ve847p",
+    "https://doi.org/10.1111/ejn.15824"
+  ],
+  "HowToAcknowledge": "Please cite the original WildLab GIN deposit and European Journal of Neuroscience publication listed in SourceDatasets and ReferencesAndLinks."
+}

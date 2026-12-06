@@ -1,0 +1,20 @@
+{
+  "TaskName": "classiclab",
+  "Manufacturer": "ANT Neuro / TMSi",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3041.505859375,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 119,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 2,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "Refa8 + WaveGuard 128",
+  "TaskDescription": "Passive central presentation of faces, objects, and cars (ClassicLab)."
+}

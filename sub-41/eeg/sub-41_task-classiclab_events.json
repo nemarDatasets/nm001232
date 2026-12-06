@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "Event trigger or merged EyeLink fixation/saccade/blink label from 3_ITW_*_channelrejTriggersXensor.set",
+    "Levels": {
+      "1": "ClassicLab stimulus onset trigger code 1 (per unfold_lab.m)",
+      "180": "Stimulus offset trigger (code 180 per unfold_lab.m / unfold_freeviewing.m)",
+      "2": "ClassicLab stimulus onset trigger code 2 (per unfold_lab.m)",
+      "20": "WildLab scene stimulus onset trigger code 20 (per unfold_freeviewing.m)",
+      "200": "Experiment start trigger (code 200 per unfold_lab.m / unfold_freeviewing.m)",
+      "255": "Experiment stop trigger (code 255 per unfold_lab.m / unfold_freeviewing.m)",
+      "3": "ClassicLab stimulus onset trigger code 3 (per unfold_lab.m)",
+      "4": "ClassicLab stimulus onset trigger code 4 (per unfold_lab.m)",
+      "5": "ClassicLab stimulus onset trigger code 5 (per unfold_lab.m)",
+      "L_blink": "EyeLink left-eye blink event merged via EYE-EEG",
+      "L_fixation": "EyeLink left-eye fixation onset merged via EYE-EEG",
+      "L_saccade": "EyeLink left-eye saccade onset merged via EYE-EEG",
+      "__": "Boundary / recording start marker in EEGLAB event stream"
+    }
+  }
+}
