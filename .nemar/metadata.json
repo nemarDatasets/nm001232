@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for: \"Wild lab: A naturalistic free viewing experiment reveals previously unknown EEG signatures of face processing\"",
-  "description": "A BIDS-formatted derivative EEG dataset from 20 participants who completed a classic laboratory task with central fixation on faces, objects, and cars, and a naturalistic free-viewing task with 171 shopping-centre scenes. EEG was recorded with a 128-channel system and synchronized with 500 Hz EyeLink eye tracking. The data are preprocessed (downsampled to 512 Hz, high-pass filtered at 0.1 Hz, bad channels marked) and support investigation of EEG signatures of face processing under natural viewing conditions.",
-  "methods_description": "Raw 1024 Hz EEG (ANT WaveGuard 128-channel and TMSi Refa8, reference Cz) was synchronized with 500 Hz EyeLink 1000 eye tracking using EYE-EEG v0.8. Data were downsampled to 512 Hz, high-pass filtered at 0.1 Hz, channel-rejected, annotated with Xensor digitized electrode locations, and converted to BIDS BrainVision format with MNE-BIDS.",
+  "description": "A BIDS derivative EEG dataset from 20 participants performing a classic laboratory face/object/car viewing task and a naturalistic free-viewing task of shopping-centre scenes with synchronized eye tracking. It supports investigation of EEG signatures of face processing under naturalistic conditions. Preprocessed continuous recordings were converted from EEGLAB format to BIDS BrainVision.",
+  "methods_description": "EEG was recorded at 1024 Hz (128-channel ANT WaveGuard / TMSi Refa8, reference Cz) and synchronized with 500 Hz EyeLink 1000 eye tracking using EYE-EEG v0.8. Data were downsampled to 512 Hz, high-pass filtered at 0.1 Hz, channel-rejected, annotated with Xensor electrode coordinates, and converted to BIDS BrainVision float32 with MNE-BIDS.",
   "license": "CC-BY-NC-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -109,7 +109,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "01264dc631046d612fabd3c6b06707e175f25ccedcdbe520d930e2f1994c232c"
+  "source_hash": "2c18001dd415db4b87017158723c34707d7ed9b2748070067933b48e3aefd7bf"
 }
